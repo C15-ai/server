@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
+# Database
+*.sqlite3
+
+# Build
+dist/
+build/
+*.egg-info/
